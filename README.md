@@ -1,1 +1,10 @@
 # cohort-haven
+# HAVEN/COHORT
+Haven/Cohort connects students directly with property owners and 
+matches them with compatible roommates, removing costly brokers.
+Target Users: College Students and Property Owners
+Tech Stack:
+Frontend and Styling: Next.js, Tailwind CSS
+Backend and Database: Express.js, PostgreSQL
+Authentication: JWT with role-based access
+Deployment: Vercel (frontend), Render (backend)
