@@ -1,9 +1,8 @@
 # cohort-haven
 <br>
-Cohort/Haven connects students directly with property owners and 
-matches them with compatible roommates, removing costly brokers.
+Cohort/Haven matches college students with compatible roommates based on their lifestyle, habits and budget.
 <br>
-Target Users: College Students and Property Owners
+Target Users: College Students moving away from home
 <br>
 Tech Stack:
 <br>
